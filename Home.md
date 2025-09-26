@@ -1,1 +1,2 @@
-Welcome to the sentinel wiki!
+Welcome to the Sentinel wiki!
+
